@@ -169,9 +169,10 @@ class SimulationEngine {
       probHeavy: current > 10 ? +Math.min(95, (current/30)*100).toFixed(1) : 0,
       probExtreme: current > 30 ? +Math.min(95, ((current-30)/60)*100).toFixed(1) : 0,
       leadTime: timeMin,
-      confidence: +Math.max(40, 95 - timeMin * 0.3).toFixed(1),
+      // No calibrated forecast-confidence model exists for this deterministic demo profile.
+      confidence: null,
       dataMode: 'DEMO',
-      method: 'Optical-flow extrapolation + ML refinement (DEMO)',
+      method: 'Deterministic synthetic rainfall scenario (DEMO)',
       cells, timeline,
     };
   }
