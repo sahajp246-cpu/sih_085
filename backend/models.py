@@ -136,7 +136,7 @@ class NowcastState(BaseModel):
     probability_heavy: float = 0.0
     probability_extreme: float = 0.0
     lead_time_min: int = 0
-    confidence_pct: float = 0.0
+    confidence_pct: Optional[float] = None
     data_mode: DataMode = DataMode.DEMO
     method: str = "Optical-flow extrapolation with ML refinement"
     cells: List[RainfallCell] = []
