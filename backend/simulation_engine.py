@@ -253,9 +253,10 @@ class ScenarioEngine:
             probability_heavy=round(prob_heavy, 1),
             probability_extreme=round(prob_extreme, 1),
             lead_time_min=time_min,
-            confidence_pct=round(max(40, 95 - time_min * 0.3), 1),
+            # No calibrated forecast-confidence model exists for deterministic demo scenarios.
+            confidence_pct=None,
             data_mode=DataMode.DEMO,
-            method="Optical-flow extrapolation + ML refinement (DEMO)",
+            method="Deterministic synthetic rainfall scenario (DEMO)",
             cells=cells,
             forecast_timeline=timeline,
         )
