@@ -209,9 +209,9 @@ function App() {
             onChange={handleScenarioChange}
           >
             <option value="baseline">☀ NORMAL (No Rain)</option>
-            <option value="moderate_rain">🌦 MODERATE (25 mm/h)</option>
-            <option value="heavy_rain">🌧 HEAVY MONSOON (60 mm/h)</option>
-            <option value="extreme_rain">⛈ EXTREME BURST (120 mm/h)</option>
+            <option value="moderate_rain">🌦 MODERATE RAIN (peak 35 mm/h)</option>
+            <option value="heavy_rain">🌧 HEAVY MONSOON (peak 75 mm/h)</option>
+            <option value="extreme_rain">⛈ EXTREME BURST (peak 130 mm/h)</option>
           </select>
           <div className="header-status">
             <Activity size={14} />
